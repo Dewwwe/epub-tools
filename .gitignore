@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.epub.bak
+.DS_Store
